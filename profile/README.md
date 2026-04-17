@@ -1,8 +1,8 @@
-# COMCHA-ES
+# COMCHA
 
 Spanish Network on Advanced Computing for Fundamental and Applied Physics
 
-This is an open collaboration focused on advanced computing, software, data analysis and methods in physics.
+[COMCHA](comcha.es) is an open collaboration focused on advanced computing, software, data analysis and methods in physics.
 
 ## Projects
 - AI Methods
@@ -14,4 +14,4 @@ This is an open collaboration focused on advanced computing, software, data anal
 - Simulation & Modeling
 
 ## Get involved
-Open an issue or contact us.
+Contact us at this [page](https://comcha.es/contact/) or open an issue.
